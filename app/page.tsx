@@ -132,7 +132,7 @@ export default function HomePage() {
                     className="w-full bg-red-600 hover:bg-red-700 text-white font-semibold"
                     onClick={() =>
                       window.open(
-                        "https://www.robiox.com.am/games/15932212022/your-sus-gas-station-worker?privateServerLinkCode=21783679465693321339431032348269",
+                        "https://roblox.com.py/games/15932212022/your-sus-gas-station-worker?privateServerLinkCode=05127960204819329149701115918502",
                         "_blank",
                       )
                     }
@@ -163,7 +163,7 @@ export default function HomePage() {
                     className="w-full bg-red-600 hover:bg-red-700 text-white font-semibold"
                     onClick={() =>
                       window.open(
-                        "https://www.robiox.com.am/games/88848566014743/AI-NPC-Friends?privateServerLinkCode=21783679465693321339431032348269",
+                        "https://roblox.com.py/games/88848566014743/NPC-Friends?privateServerLinkCode=05127960204819329149701115918502",
                         "_blank",
                       )
                     }
@@ -194,7 +194,7 @@ export default function HomePage() {
                     className="w-full bg-red-600 hover:bg-red-700 text-white font-semibold"
                     onClick={() =>
                       window.open(
-                        "https://www.robiox.com.am/games/126018438287036/Neko-Girl-Town?privateServerLinkCode=21783679465693321339431032348269",
+                        "https://roblox.com.py/games/126018438287036/Neko-Girl-Town?privateServerLinkCode=05127960204819329149701115918502",
                         "_blank",
                       )
                     }
@@ -223,7 +223,7 @@ export default function HomePage() {
                     className="w-full bg-red-600 hover:bg-red-700 text-white font-semibold"
                     onClick={() =>
                       window.open(
-                        "https://www.robiox.com.am/games/76106209840076/Weird-Neko-Untitled-Game?privateServerLinkCode=21783679465693321339431032348269",
+                        "https://roblox.com.py/games/76106209840076/Weird-Neko-Untitled-Game?privateServerLinkCode=05127960204819329149701115918502",
                         "_blank",
                       )
                     }
